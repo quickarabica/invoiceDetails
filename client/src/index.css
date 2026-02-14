@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #0a0f1a;
+  --panel: #0f172a;
+  --muted: #9fb0c9;
+  --text: #e8edf3;
+  --accent: #4ce1b6;
+  --warn: #f5a524;
+  --surface: rgba(255, 255, 255, 0.04);
+  --border: rgba(255, 255, 255, 0.08);
+  --nav-surface: rgba(10, 15, 26, 0.75);
+  --bg-gradient: radial-gradient(circle at 20% 20%, rgba(76, 225, 182, 0.08), transparent 32%),
+    linear-gradient(145deg, #0a0f1a 0%, #0c1424 50%, #0a0f1a 100%);
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+  color: var(--text);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+:root[data-theme='light'] {
+  --bg: #f5f7fb;
+  --panel: #ffffff;
+  --muted: #5c6475;
+  --text: #0f1628;
+  --accent: #1f9f85;
+  --warn: #d9822b;
+  --surface: rgba(15, 22, 40, 0.04);
+  --border: rgba(15, 22, 40, 0.12);
+  --nav-surface: rgba(255, 255, 255, 0.85);
+  --bg-gradient: radial-gradient(circle at 20% 20%, rgba(31, 159, 133, 0.12), transparent 30%),
+    linear-gradient(145deg, #f8fafc 0%, #eef2f7 50%, #f8fafc 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+}
+
+a {
+  color: var(--accent);
+}
+
+button {
+  font-family: inherit;
+}
