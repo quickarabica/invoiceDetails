@@ -1,4 +1,4 @@
-# Invoice Console – Dev Guide
+# Invoice Console 
 
 ## Setup
 
